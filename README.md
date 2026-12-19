@@ -2,7 +2,9 @@
 
 ### Digital Logic Design | NI Multisim | FSM-Based Control System
 
-\<p align="center">   \<strong>A Digital Logic Based Elevator Control System\</strong> \</p>
+<p align="center">
+  <strong>A Digital Logic Based Elevator Control System</strong>
+</p>
 
 ---
 

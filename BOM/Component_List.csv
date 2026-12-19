@@ -1,0 +1,41 @@
+Component,Type,Qty,Used In
+74LS74 (dual D flip-flop),IC,2,Control Unit
+74LS74 (dual D flip-flop),IC,1,Floor Counter
+74LS74 (dual D flip-flop),IC,2,Request Register
+74LS161 (4-bit counter),IC,1,Timer
+74LS139 (dual 2-to-4 decoder),IC,1,Request Decoder
+74LS04 (hex inverter),IC,1,Request Decoder
+74LS153 (dual 4-to-1 mux),IC,3,Request Checker
+74LS32 (quad OR),IC,1,Request Register
+74LS08 (quad AND),IC,1,Request Register
+74LS47 (BCD to 7-segment driver),IC,1,Floor Display
+NOT gate,Gate,6,Control Unit
+NOT gate,Gate,2,Floor Counter
+NOT gate,Gate,2,Timer
+AND2 gate,Gate,12,Control Unit
+AND2 gate,Gate,5,Floor Counter
+AND2 gate,Gate,1,Timer
+AND3 gate,Gate,4,Control Unit
+AND3 gate,Gate,2,Floor Counter
+AND4 gate,Gate,6,Control Unit
+OR2 gate (74LS32 section),Gate,6,Request Checker
+OR3 gate,Gate,1,Control Unit
+OR3 gate,Gate,1,Floor Counter
+OR4 gate,Gate,1,Floor Counter
+OR6 gate,Gate,2,Control Unit
+NOR2 gate,Gate,1,Timer
+XNOR2 gate,Gate,1,Timer
+Resistor 1 kOhm,Passive,7,Control Unit
+Resistor 1 kOhm,Passive,2,Floor Counter
+Resistor 1 kOhm,Passive,3,Timer
+Resistor (value not readable),Passive,7,Floor Display
+LED (blue),Output,7,Control Unit
+LED (blue),Output,2,Floor Counter
+LED (blue),Output,3,Timer
+7-segment display,Output,1,Floor Display
+Probe 2.5 V,Output,11,"UP, DN, DOOR, R0-R3, X1-X4"
+SPST switch,Input,1,Control Unit (reset)
+SPST switch,Input,4,Request Register (floor buttons)
+DC voltage source 5 V (VCC),Source,1,Control Unit
+"Clock source 1 kHz, 5 V",Source,1,Control Unit
+Total,,117,

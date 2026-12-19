@@ -110,7 +110,7 @@ Four-floor-elevator/
 │   └── Logic_Analyzer.png
 │
 └── BOM/
-    └── Components_List.pdf
+    └── Components_List
 ```
 
 *The folder structure represents the intended organization of project files. Some folders may be added as documentation and evidence are uploaded.*

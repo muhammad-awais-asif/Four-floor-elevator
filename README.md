@@ -7,6 +7,8 @@
 </p>
 
 ---
+<img width="1650" height="1275" alt="finalversion4_page-0001" src="https://github.com/user-attachments/assets/e92ab464-3a1b-4f03-8f76-f49c3b590d58" />
+
 
 ## Project Overview
 
